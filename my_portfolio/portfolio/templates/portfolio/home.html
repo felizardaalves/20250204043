@@ -1,0 +1,166 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Felizarda Alves Quefi Bere - Portofóliu</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background: #fff5f5; }
+        .hero { background: linear-gradient(135deg, #4c0546 0%, #9f127c 50%, #7f1d1d 100%); color: white; padding: 65px 0; }
+        .section { padding: 50px 0; }
+        .skill-bar { height: 12px; background: #fecdd3; border-radius: 10px; overflow: hidden; }
+        .skill-fill { height: 100%; background: rgb(18, 190, 181); }
+        .btn-merah { background: #be12a7; color: white; font-weight: bold; border-radius: 10px; padding: 12px 26px; border: none; }
+        .btn-merah:hover { background: #9f1288; color: white; }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top" style="background:#4c053a;">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#"></a>
+        <div class="navbar-nav ms-auto">
+            <a class="nav-link active" href="#home">Home</a>
+            <a class="nav-link" href="#about">About Me</a>
+            <a class="nav-link" href="#education">Education</a>
+            <a class="nav-link" href="#skills">Skills</a>
+            <a class="nav-link" href="#projects">Projects</a>
+            <a class="nav-link" href="#experience">Experience</a>
+            <a class="nav-link" href="#contact">Contact</a>
+        </div>
+    </div>
+</nav>
+<section id="home" class="hero">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-7">
+                <p style="color:#fecdd3; font-weight:700; letter-spacing:2px; font-size:20px; margin-bottom:10px;">👋 OLÁ...! BEM-VINDO MAI HAU NIA</p>
+                <span style="background:#be12a1; padding:6px 14px; border-radius:20px; font-size:11px; font-weight:bold; letter-spacing:1px;">PORTOFÓLIU PESSOÁL</span>
+                <h1 style="font-size:40px; font-weight:800; line-height:1.05; margin-top:18px;">Felizarda Alves<br>Quefi Bere</h1>
+                <h4 style="color:#fda4af; margin-top:12px; font-weight:600;">Web Developer | Estudante Engenharia - UNTL</h4>
+                <p style="color:#ffe4e6; font-size:16px; line-height:1.7; margin-top:12px; max-width:520px;">
+                    Hau estudante Engenharia iha Universidade Nacional Timor Lorosa'e (UNTL) ho interese boot iha dezenvolvimentu web no teknolojia foun.
+                </p>
+                <p style="color:#fecdd3; font-size:14px; margin-top:5px;">📍 Dili, Timor-Leste &nbsp; | &nbsp; ✉️ 25043felizardaalves@gmail.com</p>
+                <div class="mt-4">
+                    <a href="#contact" class="btn btn-merah">Kontaktu Ha'u →</a>
+                    <a href="#projects" class="btn btn-outline-light" style="border-radius:10px; padding:12px 26px; margin-left:12px;">Hare hau nia Projetu</a>
+                </div>
+            </div>
+            <div class="col-md-5 text-center">
+                <img src="{% static 'liza.jpg' %}" style="width:240px; height:240px; object-fit:cover; border-radius:50%; border:4px solid #fda4af; box-shadow: 0 0 0 8px rgba(253,164,175,0.15), 0 0 45px rgba(253,164,175,0.6);">
+                <h5 style="margin-top:18px; font-weight:700;">Felizarda Alves Quefi Bere</h5>
+                <p style="color:#cdfbfef8; font-size:18px; margin:0;">Estudante Engenharia - UNTL</p>
+                <div class="mt-3 d-flex flex-wrap gap-2 justify-content-center">
+                    <span style="background:rgba(255, 255, 255, 0.425); border:1px solid rgba(255,255,255,0.3); padding:5px 12px; border-radius:20px; font-size:12px;">Python</span>
+                    <span style="background:rgba(255, 255, 255, 0.404); border:1px solid rgba(255,255,255,0.3); padding:5px 12px; border-radius:20px; font-size:12px;">Django</span>
+                    <span style="background:rgba(255, 255, 255, 0.404); border:1px solid rgba(255,255,255,0.3); padding:5px 12px; border-radius:20px; font-size:12px;">MySQL</span>
+                    <span style="background:rgba(255, 255, 255, 0.452); border:1px solid rgba(255,255,255,0.3); padding:5px 12px; border-radius:20px; font-size:12px;">HTML</span>
+                    <span style="background:rgba(255, 255, 255, 0.425); border:1px solid rgba(255,255,255,0.3); padding:5px 12px; border-radius:20px; font-size:12px;">CSS</span>
+                    <span style="background:rgba(255, 255, 255, 0.411); border:1px solid rgba(255,255,255,0.3); padding:5px 12px; border-radius:20px; font-size:12px;">JavaScript</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="container">
+<section id="about" class="section">
+    <h2 style="color:#9f127c;">About Me</h2>
+    <p>Hau naran <b>Felizarda Alves Quefi Bere</b>, tinan 20, estudante Programa Estudu Engenharia iha <b>Universidade Nacional Timor Lorosa'e (UNTL)</b>, Dili, Timor-Leste.</p>
+    <p>Durante hau nia estudu iha UNTL, hau aprende area oin-oin iha teknolojia informasaun, hanesan fundamentu programasaun, dezenvolvimentu aplikasaun web, jestaun baze dadus, no analiza sistema. Hau iha interese boot iha dezenvolvimentu website ne'ebe la'os de'it funsiona ho diak, maibe mos iha aparensia ne'ebe furak, responsivu, no fasil atu uza husi utilizador.</p>
+    <p>Hau domina teknolojia balun, hanesan <b>Python, Django, HTML, CSS, JavaScript, no MySQL</b>. Liu husi aprendizajen ne'e, hau esforsu an nafatin atu hadia hau nia kompetensia, disiplina, no responsabilidade profissional hanesan kandidata graduada Engenharia iha futuru.</p>
+    <p>Hau fiar katak teknolojia informasaun iha papel importante tebes ba dezenvolvimentu Timor-Leste, liu-liu iha area edukasaun, servisu publiku, no ekonomia digital. Tanba ne'e, hau komprometidu atu aprende nafatin, adapta an ho dezenvolvimentu teknolojia, no kontribui ho pozitivu ba komunidade liu husi obra ne'ebe hau kria.</p>
+    <ul>
+        <li><b>Naran:</b> Felizarda Alves Quefi Bere</li>
+        <li><b>Tinan:</b> 20</li>
+        <li><b>Edukasaun:</b> UNTL - Engenharia</li>
+        <li><b>Email:</b> 25043felizardaalves@gmail.com</li>
+        <li><b>Fatin:</b> Dili, Timor-Leste</li>
+    </ul>
+</section>
+<hr>
+<section id="education" class="section">
+    <h2 style="color:#9f1293;">Education</h2>
+    <div class="card mb-3"><div class="card-body">
+        <h5>Universidade Nacional Timor Lorosa'e (UNTL)</h5>
+        <p><b>Bacharelato em Engenharia | 2025 - Agora</b></p>
+        <p>Agora dadaun hau hala'o hela estudu Bacharelato iha Programa Estudu Engenharia, Universidade Nacional Timor Lorosa'e. Iha estudu ne'e, hau aprende disiplina sira hanesan Programasaun Baziku, Estrutura Dadus, Baze Dadus, Programasaun Web, Rede Komputador, no Enjenharia Software. Liu husi tarefa no projetu oin-oin, hau treina atu hanoin ho lojiku, sistematik, no bele rezolve problema ho estrutura ne'ebe klaru.</p>
+    </div></div>
+    <div class="card mb-3"><div class="card-body">
+        <h5>Ensino Secundário</h5>
+        <p><b>Edukasaun Sekundaria | Remata Ona</b></p>
+        <p>Molok kontinua ba ensinu superior, hau remata ona edukasaun sekundaria ho diak. Iha nivel ne'e, hau hetan koñesimentu jeral, abilidade atu hanoin kritiku, no disiplina iha aprendizajen ne'ebe sai hanesan fundasaun importante atu kontinua estudu iha area Engenharia.</p>
+    </div></div>
+</section>
+<hr>
+<section id="skills" class="section">
+    <h2 style="color:#9f128c;">Skills</h2>
+    <p>Tuirmai mak abilidade ne'ebe hau aprende no dezenvolve ona durante hau nia estudu iha Programa Estudu Engenharia. Abilidade ne'e hau hetan liu husi aprendizajen iha aula, pratika, tarefa individu, no dezenvolvimentu projetu.</p>
+    <label>HTML - 80%</label><div class="skill-bar mb-3"><div class="skill-fill" style="width:80%"></div></div>
+    <label>CSS - 85%</label><div class="skill-bar mb-3"><div class="skill-fill" style="width:85%"></div></div>
+    <label>Python - 80%</label><div class="skill-bar mb-3"><div class="skill-fill" style="width:80%"></div></div>
+    <label>JavaScript - 70%</label><div class="skill-bar mb-3"><div class="skill-fill" style="width:70%"></div></div>
+    <label>MySQL - 80%</label><div class="skill-bar mb-3"><div class="skill-fill" style="width:80%"></div></div>
+</section>
+<hr>
+<section id="projects" class="section">
+    <h2 style="color:#9f127c;">Projects</h2>
+    <div class="row">
+        <div class="col-md-4 mb-3"><div class="card h-100"><div class="card-body">
+            <h5>Website Portofóliu Pessoál</h5>
+            <p>Website portofóliu pessoál ne'ebe dezenvolve hanesan parte husi Trabalho Final. Website ne'e nia objetivu mak atu aprezenta perfil, istoria edukasaun, abilidade, no projetu ne'ebe hau dezenvolve ona. Sistema ne'e harii ho Python Django no baze dadus MySQL, ho aparensia responsivu no modernu uza Bootstrap 5.</p>
+            <small>Teknolojia: Python, Django, MySQL, Bootstrap 5</small><br>
+            <a href="#" class="btn btn-sm mt-2" style="background:#be1299; color:white;">Haree Projetu</a>
+        </div></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100"><div class="card-body">
+            <h5>Sistema Jestaun Eskola</h5>
+            <p>Sistema informasaun simples ne'ebe dezenvolve atu ajuda jestaun dadus akademiku, hanesan dadus estudante no valor. Sistema ne'e dezenvolve atu fasilita prosesu rejistu, buka, no jestaun dadus ho estrutura no efisiente. Projetu ne'e harii ho Python, Django, no MySQL.</p>
+            <small>Teknolojia: Python, Django, MySQL</small><br>
+            <a href="#" class="btn btn-sm mt-2" style="background:#be1299; color:white;">Haree Projetu</a>
+        </div></div></div>
+        <div class="col-md-4 mb-3"><div class="card h-100"><div class="card-body">
+            <h5>Website Toko Online Simples</h5>
+            <p>Website simples ne'ebe dezenvolve atu aprezenta produtu no informasaun kontaktu vendedor ho klaru no furak. Website ne'e nia objetivu mak atu introdus produtu ba kliente liu husi online. Projetu ne'e dezenvolve ho HTML, CSS, no JavaScript ho aparensia responsivu.</p>
+            <small>Teknolojia: HTML, CSS, JavaScript</small><br>
+            <a href="#" class="btn btn-sm mt-2" style="background:#be128a; color:white;">Haree Projetu</a>
+        </div></div></div>
+    </div>
+</section>
+<hr>
+<section id="experience" class="section">
+    <h2 style="color:#9f1288;">Experience</h2>
+    <div class="card mb-3"><div class="card-body">
+        <h5>Projetu Akademiku - UNTL</h5>
+        <p><b>Estudante / Web Developer | 2025 - Agora</b></p>
+        <p>Hau dezenvolve projetu akademiku oin-oin iha UNTL, inklui website portofóliu, sistema jestaun eskola, no website toko online. Liu husi projetu sira ne'e, hau aprende atu halo planu, koding, teste, no aprezenta sistema ba dosente no kolega sira.</p>
+    </div></div>
+    <div class="card mb-3"><div class="card-body">
+        <h5>Aprendizajen Mandiri</h5>
+        <p><b>Self-Learning | 2024 - Agora</b></p>
+        <p>Hau aprende teknolojia foun liu husi tutorial, praktika, no projetu ki'ik. Hau foka iha Python, Django, no dezenvolvimentu web responsivu.</p>
+    </div></div>
+</section>
+<hr>
+<section id="contact" class="section">
+    <h2 style="color:#9f127c;">Contact</h2>
+    <p>Obrigada barak ba ita nia tempu no atensaun hodi vizita hau nia website portofóliu. Se ita iha pergunta, sujestaun, kritika konstrutiva, ka hakarak diskuti kona-ba kooperasaun, projetu, ka oportunidade seluk, favor kontaktu hau liu husi formulariu iha kraik ne'e.</p>
+    <p>Mensaajen hotu ne'ebe ita haruka, hau sei lee no responde ho diak liu. Hau valoriza tebes sujestaun hotu ne'ebe ita fo, tanba ne'e ajuda tebes hau atu dezenvolve an no hadia kualidade hau nia obra iha futuru.</p>
+    <form method="POST">
+        {% csrf_token %}
+        <input type="text" name="name" class="form-control mb-2" placeholder="Naran Visitante" required>
+        <input type="email" name="email" class="form-control mb-2" placeholder="Email Visitante" required>
+        <input type="text" name="subject" class="form-control mb-2" placeholder="Assuntu" required>
+        <textarea name="message" class="form-control mb-2" rows="4" placeholder="Mensajen..." required></textarea>
+        <button class="btn btn-merah">Send Message</button>
+    </form>
+    <p class="mt-3"><b>Ho respeitu,</b><br><b>Felizarda Alves Quefi Bere</b><br>Estudante Engenharia - UNTL<br>Email: 25043felizardaalves@gmail.com | Dili, Timor-Leste</p>
+</section>
+</div>
+<footer class="text-white text-center py-3" style="background:#4c0537;">
+    © 2026 Felizarda Alves Quefi Bere - Portofóliu Pessoál | Django + MySQL | UNTL Engenharia
+</footer>
+</body>
+</html>
